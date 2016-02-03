@@ -30,5 +30,5 @@ Simple implementation of Logger that sends all enabled log messages to the conso
 
 Log lines contain the elapsed time, log level, logger name and log message:
 
-`176 INFO examples.Sort - Populating an array of 2 elements in reverse order.`
+    176 INFO examples.Sort - Populating an array of 2 elements in reverse order.
 
