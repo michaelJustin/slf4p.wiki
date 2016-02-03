@@ -2,12 +2,13 @@ Simple implementation of Logger that sends all enabled log messages to the conso
 
 ## Configuration
 
-defaultLogLevel - sets the default log level of the logger factory.
+`defaultLogLevel` - sets the default log level of the logger factory.
 
 
-`  // configure `
-  `SimpleLogger.Configure('defaultLogLevel', 'info');`
-  `Logger := LoggerFactory.GetLogger('simple');`
+
+`SimpleLogger.Configure('defaultLogLevel', 'info');`
+
+`Logger := LoggerFactory.GetLogger('simple');`
 
 ## Output example
 
