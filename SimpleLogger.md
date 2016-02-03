@@ -1,14 +1,28 @@
 Simple implementation of Logger that sends all enabled log messages to the console. 
 
+## Registration
+
+    program Test;
+    interface
+    uses
+      djLogOverSimpleLogger, // registers the 'simple' logger implementation
+      UnitA, ...
+      ...;
+    begin
+      ...
+    end.
+
 ## Configuration
 
 `defaultLogLevel` - sets the default log level of the logger factory.
 
 
-
-`SimpleLogger.Configure('defaultLogLevel', 'info');`
-
-`Logger := LoggerFactory.GetLogger('simple');`
+    // set default log level any time
+    SimpleLogger.Configure('defaultLogLevel', 'info');
+    ...
+    Logger := LoggerFactory.GetLogger('examples.Sort');
+    ...
+    Logger.Info('Populating an array of 2 elements in reverse order.');
 
 ## Output example
 
