@@ -1,0 +1,12 @@
+Simple implementation of Logger that sends all enabled log messages to the console. 
+
+## Configuration
+
+defaultLogLevel - sets the default log level of the logger factory.
+
+## Output example
+
+Log lines contain the elapsed time, log level, logger name and log message:
+
+`176 INFO examples.Sort - Populating an array of 2 elements in reverse order.`
+
