@@ -1,6 +1,6 @@
 Simple implementation of Logger that sends all enabled log messages to the console. 
 
-## Registration
+## SimpleLogger registration
 
     program Test;
     interface
@@ -12,7 +12,7 @@ Simple implementation of Logger that sends all enabled log messages to the conso
       ...
     end.
 
-## Configuration
+## SimpleLogger configuration
 
 ### Default log level for new loggers
 
