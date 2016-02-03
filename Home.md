@@ -2,6 +2,12 @@
 
 ### Register a specific implementation
 
+To register a specific logging framework, just add one of the djLogOver... units to the project.
+
+* djLogOverSimpleLogger
+* djLogOverNOPLogger
+* djLogOverLog4DLogger
+
     
     program Test;
     interface
