@@ -14,6 +14,8 @@ Simple implementation of Logger that sends all enabled log messages to the conso
 
 ## Configuration
 
+### Default log level for new loggers
+
 `defaultLogLevel` - sets the default log level of the logger factory.
 
 
