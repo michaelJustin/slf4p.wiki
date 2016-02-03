@@ -4,6 +4,11 @@ Simple implementation of Logger that sends all enabled log messages to the conso
 
 defaultLogLevel - sets the default log level of the logger factory.
 
+
+`  // configure `
+  `SimpleLogger.Configure('defaultLogLevel', 'info');`
+  `Logger := LoggerFactory.GetLogger('simple');`
+
 ## Output example
 
 Log lines contain the elapsed time, log level, logger name and log message:
