@@ -36,9 +36,12 @@
     begin
       inherited;
       
-      Logger := TdjLoggerFactory.GetLogger('main.logger');
-      Logger.Trace('Creating instance.');
+      Logger := TdjLoggerFactory.GetLogger('main.Logger');
+      Logger.Trace('Creating instance of TMyMainClass.');
       ...
     end;
     
+Log output:
+
+    42 TRACE main.Logger - Creating instance of TMyMainClass.
      
