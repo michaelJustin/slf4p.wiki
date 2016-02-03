@@ -6,7 +6,8 @@ To register a specific logging framework, just add one of the djLogOver... units
 
 * djLogOverSimpleLogger
 * djLogOverNOPLogger
-* djLogOverLog4DLogger
+* djLogOverLog4D
+
 
 
     program Test;
