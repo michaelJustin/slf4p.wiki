@@ -6,7 +6,7 @@ To register a specific logging framework, just add one of the `djLogOver...` uni
 
 Available binding units: `djLogOverSimpleLogger`, `djLogOverNOPLogger`, `djLogOverLog4D`
 
-
+#### Example
 
     program Test;
     interface
