@@ -18,6 +18,17 @@ Available binding units: djLogOverSimpleLogger, djLogOverNOPLogger, djLogOverLog
       ...
     end.
 
+#### djLogOverLog4D
+
+This unit will register Log4D as the logging framework. Configuration of Log4D must be applied as usual, either by invoking file based configuration, or by setting properties in application code (or both).
+
+#### djLogOverSimpleLogger
+
+This unit will register SimpleLogger as the logging framework. For configuration please check its Wiki page.
+
+#### djLogOverNOPLogger
+
+This unit will register NOPLogger as logging framework. NOPLogger actually does nothing, so it is equivalent to disabling logging for the program.
 
 ### Create loggers where needed
 
