@@ -4,7 +4,7 @@
 
 To register a specific logging framework, just add one of the `djLogOver...` units to the project.
 
-Available binding units: `djLogOverSimpleLogger`, `djLogOverNOPLogger`, `djLogOverLog4D`
+Available binding units: `djLogOverSimpleLogger`, `djLogOverNOPLogger`, `djLogOverLog4D`, `djLogOverLazLogger`
 
 #### Example
 
@@ -35,6 +35,10 @@ This unit will register [[SimpleLogger|SimpleLogger]] as the logging framework. 
 #### djLogOverNOPLogger
 
 This unit will register NOPLogger as logging framework. NOPLogger actually does nothing, so it is equivalent to disabling logging for the program.
+
+#### djLogOverLazLogger
+
+This unit will register LazLogger as logging framework.
 
 ### Create loggers where needed
 
