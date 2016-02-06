@@ -6,7 +6,7 @@ LazLogger supports dynamic enabling of loggers with command-line parameters. The
     ...
     DebugLogger.ParamForEnabledLogGroups := '--debug-enabled=';
 
-With the LazLogger binding, all loggers are enabled by default, so you can disable them only. For example you can disable loggers with:
+With the LazLogger binding, all loggers are enabled by default, so you can disable them only. For example you can disable the two loggers `logger1` and `logger2` with:
 
     HelloWorld.exe --debug-enabled=-logger1,-logger2
 
