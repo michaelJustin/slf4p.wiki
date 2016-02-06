@@ -8,15 +8,21 @@ Available binding units: `djLogOverSimpleLogger`, `djLogOverNOPLogger`, `djLogOv
 
 #### Example
 
-    program Test;
-    interface
+    program HelloWorld;
+
     uses
-      djLogOverSimpleLogger, // registers the 'simple' logger implementation
-      UnitA, ...
-      ...;
+      djLogOverLazLogger, djLogAPI, djLoggerFactory;
+
+    var
+      Logger: ILogger;
+
     begin
-      ...
-    end.
+      Logger := TdjLoggerFactory.GetLogger('demo');
+      Logger.Info('Hello World');
+
+      WriteLn('hit any key');
+      ReadLn;
+    end. 
 
 #### djLogOverLog4D
 
