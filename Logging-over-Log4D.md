@@ -1,4 +1,4 @@
-# Log4D Ehllo World example
+# Log4D Hello World example
 
 In the Hello World example project for the Log4D binding, the first lines set up and configure Log4D to use a console appender.
 
