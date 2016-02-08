@@ -30,7 +30,7 @@ This unit will register Log4D as the logging framework. Configuration of Log4D m
 
 #### djLogOverSimpleLogger
 
-This unit will register [[SimpleLogger|SimpleLogger]] as the logging framework. For configuration please check its Wiki page.
+This unit will register [[SimpleLogger|SimpleLogger]] as the logging framework. See [[SimpleLogger]] for details.
 
 #### djLogOverNOPLogger
 
@@ -38,7 +38,7 @@ This unit will register NOPLogger as logging framework. NOPLogger actually does 
 
 #### djLogOverLazLogger
 
-This unit will register LazLogger as logging framework.
+This unit will register LazLogger as logging framework. See [[Logging over LazLogger]] for details.
 
 ### Create loggers where needed
 
