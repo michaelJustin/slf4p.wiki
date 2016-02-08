@@ -1,6 +1,6 @@
 # Command-line configuration
 
-LazLogger supports dynamic enabling of loggers with command-line parameters. The name of the parameter must be defined by setting the `ParamForEnabledLogGroups` parameter.
+[[LazLogger|http://wiki.lazarus.freepascal.org/LazLogger]] supports dynamic enabling of loggers with command-line parameters. The name of the parameter must be defined by setting the `ParamForEnabledLogGroups` parameter.
 
     uses LazLogger, ...
     ...
