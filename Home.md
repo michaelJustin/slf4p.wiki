@@ -43,7 +43,7 @@ This unit will register [[SimpleLogger|SimpleLogger]] as the logging framework. 
 
 #### djLogOverNOPLogger
 
-This unit will register NOPLogger as logging framework. NOPLogger actually does nothing, so it is equivalent to disabling logging for the program, and removing dependencies on a specific external logging framework.
+This unit will register NOPLogger as logging framework. NOPLogger actually does nothing, so it is equivalent to disabling logging for the program, and removing dependencies (except on SLF4P).
 
 ### Create loggers where needed
 
