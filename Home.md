@@ -7,7 +7,7 @@ To register a specific logging framework, just add one of the `djLogOver...` uni
 Available binding units: 
 
 * `djLogOverLog4D` for logging over Log4D 
-* `djLogOverLazLogger` for logging over LazLogger
+* `djLogOverLazLogger` for logging over [[LazLogger|http://wiki.lazarus.freepascal.org/LazLogger]]
 * `djLogOverSimpleLogger` for logging over SimpleLogger (included)
 * `djLogOverNOPLogger` for logging over NOPLogger (included)
 
@@ -35,7 +35,7 @@ This unit will register Log4D as the logging framework. Configuration of Log4D m
 
 #### djLogOverLazLogger
 
-This unit will register LazLogger as logging framework. See [[Logging over LazLogger]] for details.
+This unit will register [[LazLogger|http://wiki.lazarus.freepascal.org/LazLogger]] as logging framework. See [[Logging over LazLogger]] for details.
 
 #### djLogOverSimpleLogger
 
