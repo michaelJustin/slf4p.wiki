@@ -1,4 +1,8 @@
-### For projects which use SLF4P### For projects which use SLF4P
+### For new projects
+
+New open source projects can start using a SimpleLogger or NOPLogger and later chose the preferred logging framework. 
+
+### For projects which use SLF4P
 
 #### Add detailed console logging to DUnit and FPCUnit test projects
 
