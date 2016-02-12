@@ -76,6 +76,3 @@ Log output:
 
     42 TRACE main.Logger - Creating instance of TMyMainClass.
      
-### Inspired by SLF4J
-
-In a 2013 [[study|http://blog.takipi.com/githubs-10000-most-popular-java-projects-here-are-the-top-libraries-they-use/]], slf4j (which was the inspiration for slj4p) was the most popular Java library on GitHub 
