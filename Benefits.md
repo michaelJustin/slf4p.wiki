@@ -1,4 +1,4 @@
-### For projects which use SLF4P
+### For projects which use SLF4P### For projects which use SLF4P
 
 #### Add detailed console logging to DUnit and FPCUnit test projects
 
