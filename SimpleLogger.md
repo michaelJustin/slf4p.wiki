@@ -26,9 +26,15 @@ Simple implementation of Logger that sends all enabled log messages to the conso
     ...
     Logger.Info('Populating an array of 2 elements in reverse order.');
 
-## Output example
+
+### Output example
 
 Log lines contain the elapsed time, log level, logger name and log message:
 
     176 INFO examples.Sort - Populating an array of 2 elements in reverse order.
 
+## Date and time format
+
+`showDateTime` - Set to true if you want the current date and time to be included in output messages. Default is false
+
+`dateTimeFormat` - The date and time format to be used in the output messages. The pattern describing the date and time format is defined by FormatDateTime. If the format is not specified or is invalid, the number of milliseconds since start up will be output. 
