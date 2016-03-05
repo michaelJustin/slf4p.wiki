@@ -1,6 +1,6 @@
 # Log4D Hello World example
 
-In the Hello World example project for the [[Log4D|http://sourceforge.net/projects/log4d/]] binding, the first lines set up and configure Log4D to use a console appender.
+In the Hello World example project for the [[Log4D|http://sourceforge.net/projects/log4d/]] binding, the first lines set up and configure Log4D to use a console appender (the LogConsoleAppender unit is included in the SLF4P example folder).
 
     program HelloWorld;
     
