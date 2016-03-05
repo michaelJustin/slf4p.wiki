@@ -3,14 +3,12 @@ Simple implementation of Logger that sends all enabled log messages to the conso
 ## SimpleLogger registration
 
     program Test;
+    
     interface
+    
     uses
       djLogOverSimpleLogger, // registers the 'simple' logger implementation
-      UnitA, ...
-      ...;
-    begin
       ...
-    end.
 
 ## SimpleLogger configuration
 
